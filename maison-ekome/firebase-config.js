@@ -1,11 +1,9 @@
-// Configuration du projet Firebase de la maison.
-// Remplacez chaque "A_REMPLACER" par les valeurs données par Firebase
-// (Paramètres du projet > Vos applications > Configuration du SDK).
+// Configuration du projet Firebase de la maison (maison-ekome).
 export const firebaseConfig = {
-  apiKey: "A_REMPLACER",
-  authDomain: "A_REMPLACER",
-  projectId: "A_REMPLACER",
-  storageBucket: "A_REMPLACER",
-  messagingSenderId: "A_REMPLACER",
-  appId: "A_REMPLACER"
+  apiKey: "AIzaSyCx3rhsKPJ8qSeT928aqWYHHc8d1mrYhLY",
+  authDomain: "maison-ekome.firebaseapp.com",
+  projectId: "maison-ekome",
+  storageBucket: "maison-ekome.firebasestorage.app",
+  messagingSenderId: "359489809160",
+  appId: "1:359489809160:web:0fdc7af352d39556ab1abd"
 };
